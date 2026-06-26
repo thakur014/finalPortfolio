@@ -1,0 +1,21 @@
+:root {
+  /* Colors */
+  --bg: #0A0B0D;
+  --bg-elevated: #121418;
+  --surface: #17191E;
+  --text-primary: #F3F0EA;
+  --text-secondary: #A6A8AD;
+  --line: rgba(243, 240, 234, 0.14);
+  --accent: #D7FF2F;
+  --accent-dark: #9FCB00;
+  --danger: #FF5C5C;
+
+  /* Font Families */
+  --font-display: 'Anton', sans-serif;
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Scroll Behavior */
+  scroll-behavior: auto; /* Managed by Lenis */
+}
